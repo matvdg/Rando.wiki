@@ -20,7 +20,7 @@
 * **Feat:** Add polyline previews in Trails list
 * **Feat:** Add a driving directions button for a trail
 * **Feat:** Add a delete trail button for a trail (with option to remove or not associated downloaded tiles)
-* **Feat:** Add famous Pyrénées peaks
+* **Feat:** Add POIs (famous Pyrénées peaks)
 
 ## 1.2 (next release)
 
