@@ -11,15 +11,16 @@
 
 ## 1.1 (current release)
 
+* **Fix:** bugs about tiles management: trying to download tiles without internet (displaying an error alert instead of displaying it has been downloaded, which was wrong) and displaying "download" instead of "delete" after deletion to let the user download tiles again
 * **Feat:** Sort by date
 * **Feat:** Generate and display department/country for a trail (used for filtering)
 * **Feat:** Add favorites trails
-* **Fix:** bugs about tiles management: trying to download tiles without internet (displaying an error alert instead of displaying it has been downloaded, which was wrong) and displaying "download" instead of "delete" after deletion to let the user download tiles again
 * **Feat:** Filter view including OnlyDisplayed, OnlyFavs and departments/countries
 * **Feat:** Brand new elevation algorithm far more accurate
 * **Feat:** Add polyline previews in Trails list
 * **Feat:** Add a driving directions button for a trail
 * **Feat:** Add a delete trail button for a trail (with option to remove or not associated downloaded tiles)
+* **Feat:** Add famous Pyrénées peaks
 
 ## 1.2 (next release)
 
