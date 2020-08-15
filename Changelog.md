@@ -11,7 +11,7 @@
 
 ## 1.1 (current release)
 
-* **Fix:** bugs about tiles management: trying to download tiles without internet (displaying an error alert instead of displaying it has been downloaded, which was wrong) and displaying "download" instead of "delete" after deletion to let the user download tiles again
+* **Fix:** Fix bugs about tiles management: trying to download tiles without internet (displaying an error alert instead of displaying it has been downloaded, which was wrong) and displaying "download" instead of "delete" after deletion to let the user download tiles again
 * **Feat:** Sort by date
 * **Feat:** Generate and display department/country for a trail (used for filtering)
 * **Feat:** Add favorites trails
@@ -26,3 +26,5 @@
 
 * **Feat:** Display multiple trails on the map
 * **Feat:** Pick a Color for the polyline
+* **Fix:** Fix binding bugs between a trail and the trails list (e.g. when displayedOnMap/isFavorite changes must be immediately applied)
+* **Fix:** Modals improvements (better UI/UX for map infos, POI info and Filter modals)
