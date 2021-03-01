@@ -9,7 +9,7 @@
 * **Feat:** Trail elevation graph
 * **Feat:** Tiles management for a trail (download, remove)
 
-## 1.1 (current release)
+## 1.1
 
 * **Fix:** Fix bugs about tiles management: trying to download tiles without internet (displaying an error alert instead of displaying it has been downloaded, which was wrong) and displaying "download" instead of "delete" after deletion to let the user download tiles again
 * **Feat:** Sort by date
@@ -22,9 +22,14 @@
 * **Feat:** Add a delete trail button for a trail (with option to remove or not associated downloaded tiles)
 * **Feat:** Add POIs (famous Pyrénées peaks)
 
-## 1.2 (next release)
+## 1.2
 
 * **Feat:** Display multiple trails on the map
 * **Feat:** Pick a Color for the polyline
 * **Fix:** Fix binding bugs between a trail and the trails list (e.g. when displayedOnMap/isFavorite changes must be immediately applied)
 * **Fix:** Modals improvements (better UI/UX for map infos, POI info and Filter modals)
+
+## 1.3 (current release)
+
+* **Fix:** Fix broken IGN API, new API MAPS V2 with improved maps and details instead
+* **Fix:** Fix dark mode issues with iOS 14
