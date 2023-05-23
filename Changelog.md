@@ -49,5 +49,7 @@
 * **Fix:** Fix bug downloading nothing if layer is not an overlay but a standard Maps mapType (standard, hybrid, flyover) instead with fallbackLayer (default == ign25 in that case), in other cases download the appropriate Tiles according to selected overlay layer
 * **Chore:** Refactor broken currentLayer (global var) / selectedLayer (Binding) system with just `@Binding var selectedLayer: Layer` and UserDefaults persisted setting, tracking overlays changes to avoid maps blinking checking all overlays (MKTileOverlay and Polyline) individually (comparing arrays of polylines with custom equal methods comparing UDID and colors)
 
+## 1.5 (next release)
 
-
+* **Feat:** Add new colors to the palette
+* **Fix:** Fix UI black backgrounds in lists with Split View in landscape (iPhone) or Mac/iPad 
