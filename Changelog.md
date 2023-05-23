@@ -47,7 +47,7 @@
 * **Fix:** Improve TileManager downloading status tracking with associated value enum `downloading(id)` so that progression can be recovered if we go to another trail and come back, instead of hiding it, and in this another trail UI warns about another download in progress and prevents multiple download at the same time (would be too slow)
 * **Feat:** Update TilesRow UI with all states (download, downloading, other download in progress, downloaded) with appropriate iCloud SF symbols and ProgressView (native by the way, removing old custom ProgressBar), Text, and ButtonStyle enabled (download) in blue or disabled (downloading, downloaded) in green
 * **Fix:** Fix bug downloading nothing if layer is not an overlay but a standard Maps mapType (standard, hybrid, flyover) instead with fallbackLayer (default == ign25 in that case), in other cases download the appropriate Tiles according to selected overlay layer
-**Chore:** Refactor broken currentLayer (global var) / selectedLayer (Binding) system with just `@Binding var selectedLayer: Layer` and UserDefaults persisted setting, tracking overlays changes to avoid maps blinking checking all overlays (MKTileOverlay and Polyline) individually (comparing arrays of polylines with custom equal methods comparing UDID and colors)
+* **Chore:** Refactor broken currentLayer (global var) / selectedLayer (Binding) system with just `@Binding var selectedLayer: Layer` and UserDefaults persisted setting, tracking overlays changes to avoid maps blinking checking all overlays (MKTileOverlay and Polyline) individually (comparing arrays of polylines with custom equal methods comparing UDID and colors)
 
 
 
