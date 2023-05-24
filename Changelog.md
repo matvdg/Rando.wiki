@@ -53,3 +53,8 @@
 
 * **Feat:** Add new colors to the palette
 * **Fix:** Fix UI black backgrounds in lists with Split View in landscape (iPhone) or Mac/iPad and in ChartView
+* **Feat:** user choose now choose the layer to download for a trail, not just the default one, but it applies as default therefore. User can now check for each layer if the tiles have been downloaded or not and it displays accordingly the appropriate layer in the trail's map preview.
+* **Refactor** Refactor of TileManager, fixing all huge memory leaks (Ram usage growing and crashing the app when big download), idle/downloading(id) state machine preventing recomputing (blocked on specific download)  + background task
+* **Feat:** User can cancel a pending downloading task,
+* **Fix:** User is now able to download tiles in a trail view then leave the trail view (visit another trail view for exemple), come back in the original trail view but he can still recover the task and being able to cancel it thanks to a shared TaskManager (before it was the last edge case where the task was lost : after the cancellation the task was still pending due to the loss of the reference after such manipulation, leading to the same memory leak then crash as before as the state was back to Idle but the task still downloading -> so that all the TilesManager refactor guard wouldn't prevent the expensive computations, which explains the memory leak and crash)
+
