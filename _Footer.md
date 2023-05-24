@@ -1,1 +1,1 @@
-![Rando app icon](https://github.com/matvdg/Rando/blob/master/Rando/Assets.xcassets/AppIcon.appiconset/87.png?raw=true) Rando by Mathieu Vandeginste 2020
+Rando by Mathieu Vandeginste 2023
