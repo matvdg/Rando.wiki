@@ -52,4 +52,4 @@
 ## 1.5 (next release)
 
 * **Feat:** Add new colors to the palette
-* **Fix:** Fix UI black backgrounds in lists with Split View in landscape (iPhone) or Mac/iPad 
+* **Fix:** Fix UI black backgrounds in lists with Split View in landscape (iPhone) or Mac/iPad and in ChartView
