@@ -59,5 +59,6 @@
 * **Fix:** User is now able to download tiles in a trail view then leave the trail view (visit another trail view for exemple), come back in the original trail view but he can still recover the task and being able to cancel it thanks to a shared TaskManager (before it was the last edge case where the task was lost : after the cancellation the task was still pending due to the loss of the reference after such manipulation, leading to the same memory leak then crash as before as the state was back to Idle but the task still downloading -> so that all the TilesManager refactor guard wouldn't prevent the expensive computations, which explains the memory leak and crash)
 * **Feat:** Add swissTopo
 * **Fix:** Improve streaming tiles experience with live streaming bug background tasks to persist tiles (faster, better)
+* **Feat:** Altitude at userLocation, updated color for user location 
 
 
