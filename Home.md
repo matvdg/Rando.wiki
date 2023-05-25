@@ -63,7 +63,8 @@
 
 ## 1.6 (next release)
 
-* **Feat:** add custompathview to customize path color AND thickness
-* **Fix:** add NSLocationUsageDescription for macOS validation + localized info.plist for NSLocationUsageDescription (macOS) and NSLocationWhenInUseUsageDescription (iOS)
+* **Feat:** Add custompathview to customize path color AND thickness
+* **Fix:** Add NSLocationUsageDescription for macOS validation + localized info.plist for NSLocationUsageDescription (macOS) and NSLocationWhenInUseUsageDescription (iOS)
+* **Chore:** Remove useless Surge library and so warnings
 
 
