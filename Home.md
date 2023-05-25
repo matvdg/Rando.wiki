@@ -34,7 +34,7 @@
 * **Fix:** Fix broken IGN API, new API MAPS V2 with improved vectorial maps but less details instead
 * **Fix:** Fix dark mode issues with iOS 14
 
-## 1.4 (current release)
+## 1.4
 
 * **Feat:** Reintroduce old IGN 25000 map, along with others (LayerView), removing useless and confusing options (offline mode, delete cache...)
 * **Fix:** Fix GPX import, works now with all GPX types
@@ -49,7 +49,7 @@
 * **Fix:** Fix bug downloading nothing if layer is not an overlay but a standard Maps mapType (standard, hybrid, flyover) instead with fallbackLayer (default == ign25 in that case), in other cases download the appropriate Tiles according to selected overlay layer
 * **Chore:** Refactor broken currentLayer (global var) / selectedLayer (Binding) system with just `@Binding var selectedLayer: Layer` and UserDefaults persisted setting, tracking overlays changes to avoid maps blinking checking all overlays (MKTileOverlay and Polyline) individually (comparing arrays of polylines with custom equal methods comparing UDID and colors)
 
-## 1.5 (next release)
+## 1.5 (current release)
 
 * **Feat:** Add new colors to the palette
 * **Fix:** Fix UI black backgrounds in lists with Split View in landscape (iPhone) or Mac/iPad and in ChartView
@@ -60,5 +60,10 @@
 * **Feat:** Add swissTopo
 * **Fix:** Improve streaming tiles experience with live streaming bug background tasks to persist tiles (faster, better)
 * **Feat:** Altitude at userLocation, updated color for user location 
+
+## 1.6 (next release)
+
+* **Feat:** add custompathview to customize path color AND thickness
+* **Fix:** add NSLocationUsageDescription for macOS validation + localized info.plist for NSLocationUsageDescription (macOS) and NSLocationWhenInUseUsageDescription (iOS)
 
 
