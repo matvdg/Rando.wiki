@@ -69,6 +69,7 @@
 * **Fix:**  Improve sorting in TrailView: default is now by name (alphabetical order) and elevation & distance sorting are now from greatest to smallest, not the contrary
 * **Feat:** Add trails (GR10) + POIs + filter GR10 feature
 * **Fix:** Fix UI bottom corner radius glitch in bottomSheets in HomeView
+* **Fix:** Hide elevations details and elevation graph in TrailDetail when no alt in the GPX
 
 
 
