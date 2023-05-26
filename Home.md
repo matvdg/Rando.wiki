@@ -66,5 +66,11 @@
 * **Feat:** Add custompathview to customize path color AND thickness
 * **Fix:** Add NSLocationUsageDescription for macOS validation + localized info.plist for NSLocationUsageDescription (macOS) and NSLocationWhenInUseUsageDescription (iOS)
 * **Chore:** Remove useless Surge library and so warnings
+* **Fix:**  Improve sorting in TrailView: default is now by name (alphabetical order) and elevation & distance sorting are now from greatest to smallest, not the contrary
+* **Feat:** Add trails (GR10) + POIs + filter GR10 feature
+* **Fix:** Fix UI bottom corner radius glitch in bottomSheets in HomeView
+
+
+
 
 
