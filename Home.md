@@ -76,6 +76,7 @@
 
 * **Feat:** Add search and dynamic filters in TrailView
 * **Feat:** Add a lock mode to hide tabBar
+* **Feat:** Add remove layers feature
 * **Fix:** Empty screen when sidebar on macOS and iPadOS
 * **Refactor:** Refactor TilesManager with a state for Trail (unknown, notDownloaded, downloading, downloaded) so that it can immediately display the TrailDetailsView screen with unknown state (displaying loading...), trigger async loading, then display the appropriate information
 
