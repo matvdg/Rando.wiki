@@ -82,6 +82,7 @@
 
 ## 1.8 (next release)
 
-* **Feat:** Add Swift Semaphore to manage properly huge download (such as GR10) with batch (by 5) processing instead of getting timeouts * * **Fix:** Improve colors management, main tint color switch to green, handling trail colors in dark mode, checkmark for selected color
+* **Feat:** Add Swift Semaphore to manage properly huge download (such as GR10) with batch (by 5) processing instead of getting timeouts
+* **Fix:** Improve colors management, main tint color switch to green, handling trail colors in dark mode, checkmark for selected color
 * **Fix:** Fix wrong display of EnabledFiltersView
 * **Fix:** Fix rows order in TrailDetail, now Display on the map then Custom path at the top
