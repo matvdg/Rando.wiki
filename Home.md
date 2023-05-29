@@ -86,3 +86,5 @@
 * **Fix:** Improve colors management, main tint color switch to green, handling trail colors in dark mode, checkmark for selected color
 * **Fix:** Fix wrong display of EnabledFiltersView
 * **Fix:** Fix rows order in TrailDetail, now Display on the map then Custom path at the top
+* **Fix:** Improve feedbacks with Taptic Engine
+* **Fix:** Fix headingView bug
