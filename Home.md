@@ -72,7 +72,7 @@
 * **Fix:** Hide elevations details and elevation graph in TrailDetail when no alt in the GPX
 
 
-## 1.7 (current release)
+## 1.7
 
 * **Feat:** Add search and dynamic filters in TrailView
 * **Feat:** Add a lock mode to hide tabBar
@@ -80,7 +80,7 @@
 * **Fix:** Empty screen when sidebar on macOS and iPadOS
 * **Refactor:** Refactor TilesManager with a state for Trail (unknown, notDownloaded, downloading, downloaded) so that it can immediately display the TrailDetailsView screen with unknown state (displaying loading...), trigger async loading, then display the appropriate information
 
-## 1.8 (next release)
+## 1.8 (current release)
 
 * **Feat:** Add Swift Semaphore to manage properly huge download (such as GR10) with batch (by 5) processing instead of getting timeouts
 * **Fix:** Improve colors management, main tint color switch to green, handling trail colors in dark mode, checkmark for selected color
@@ -88,3 +88,9 @@
 * **Fix:** Fix rows order in TrailDetail, now Display on the map then Custom path at the top
 * **Fix:** Improve feedbacks with Taptic Engine
 * **Fix:** Fix headingView bug
+
+## 1.9 (next release)
+
+* **Feat:** Add brand new ImportView to load several GPX at once from Files app, Fitness app or URL
+* **Feat:** View, sort (by date, distance or duration), filter by distance or activity and import workouts from Apple Health (Fitness app) in WorkoutView
+* **Fix:** Fix UI in LayerView
