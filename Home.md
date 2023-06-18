@@ -91,6 +91,9 @@
 
 ## 1.9 (next release)
 
-* **Feat:** Add brand new ImportView to load several GPX at once from Files app, Fitness app or URL
+* **Feat:** Add brand new ImportView to load several GPX at once from Files app, Fitness app or URL via pasteboard
+* **Feat:** Add brand new UI for TrailView, cleaner, more infos (difficulty, description), improved customization with all colors and new UI
 * **Feat:** View, sort (by date, distance or duration), filter by distance or activity and import workouts from Apple Health (Fitness app) in WorkoutView
-* **Fix:** Fix UI in LayerView
+* **Feat:** SettingsView with new setting : set the average speed and other options
+* **Fix:** Fix UI in LayerView, localizables
+
