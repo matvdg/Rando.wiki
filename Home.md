@@ -80,7 +80,7 @@
 * **Fix:** Empty screen when sidebar on macOS and iPadOS
 * **Refactor:** Refactor TilesManager with a state for Trail (unknown, notDownloaded, downloading, downloaded) so that it can immediately display the TrailDetailsView screen with unknown state (displaying loading...), trigger async loading, then display the appropriate information
 
-## 1.8 (current release)
+## 1.8
 
 * **Feat:** Add Swift Semaphore to manage properly huge download (such as GR10) with batch (by 5) processing instead of getting timeouts
 * **Fix:** Improve colors management, main tint color switch to green, handling trail colors in dark mode, checkmark for selected color
@@ -89,11 +89,16 @@
 * **Fix:** Improve feedbacks with Taptic Engine
 * **Fix:** Fix headingView bug
 
-## 1.9 (next release)
+## 1.9
 
 * **Feat:** Add brand new ImportView to load several GPX at once from Files app, Fitness app or URL via pasteboard
 * **Feat:** Add brand new UI for TrailView, cleaner, more infos (difficulty, description), improved customization with all colors and new UI
 * **Feat:** View, sort (by date, distance or duration), filter by distance or activity and import workouts from Apple Health (Fitness app) in WorkoutView
 * **Feat:** SettingsView with new setting : set the average speed and other options
 * **Fix:** Fix UI in LayerView, localizables
+
+## 1.10 (current release)
+* **Refacgtor:** : TrailView UI
+* **Feat:** : sharing GPX files (import and export to another app/device/person)
+* **Fix:** : not saving Trails if toggle isDisplayedOnMap
 
