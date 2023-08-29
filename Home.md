@@ -98,7 +98,7 @@
 * **Fix:** Fix UI in LayerView, localizables
 
 ## 1.10 (current release)
-* **Refacgtor:** : TrailView UI
+* **Refactor:** : TrailView UI
 * **Feat:** : sharing GPX files (import and export to another app/device/person)
 * **Fix:** : not saving Trails if toggle isDisplayedOnMap
 
