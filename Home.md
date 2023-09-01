@@ -102,7 +102,7 @@
 * **Feat:** : sharing GPX files (import and export to another app/device/person)
 * **Fix:** : not saving Trails if toggle isDisplayedOnMap
 
-## 2.O (next release)
+## 2.0 (next release)
 * **Feat:** : add more than 1500 POIs (peaks, refuges...) with generated icons and remote pictures persisted locally if internet is available to be available offline later during the hike
 * **Feat:** : in InfoPoiView on the map (bottomSheet), see website and phone number if available, and click and star button if you can collect the POI
 * **Feat:** : now you can search and filter POIs by categories and sort them by name or altitude
