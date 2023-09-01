@@ -102,3 +102,12 @@
 * **Feat:** : sharing GPX files (import and export to another app/device/person)
 * **Fix:** : not saving Trails if toggle isDisplayedOnMap
 
+## 2.O (next release)
+* **Feat:** : add more than 1500 POIs (peaks, refuges...) with generated icons and remote pictures persisted locally if internet is available to be available offline later during the hike
+* **Feat:** : in InfoPoiView on the map (bottomSheet), see website and phone number if available, and click and star button if you can collect the POI
+* **Feat:** : now you can search and filter POIs by categories and sort them by name or altitude
+* **Fix:** : async computation of the sizes of the layers in Settings (it was freezing if a lot of tiles downloaded)
+* **Feat:** : filter on the map the POIs you want to display (all, none, refuge, sheld, peak, waterfall)
+* **Fix:** : Apple Watch imported workouts took the date of the workout, not of the importation, so it was hard to find them in trails sorted by importDate. Now it properly takes the date of importation to be visible at the top of the trails sorted by Date of importation, but you can still know the date of the workout because it's written in the description + fix wrong formatting date display
+* **Feat:** : Collection feature (collect POIs if you hike close to them)
+* **Feat:** : you can filter collected POIs as well by categories ans sort them by name, altitude or date of collection
