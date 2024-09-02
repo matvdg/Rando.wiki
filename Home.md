@@ -115,6 +115,8 @@
 
 ## 2.1 (next release)
 * **Feat:** : add more POIs (peaks, refuges, lakes, shops...)
+* **Feat:** : add HRP trails
+* **Feat:** : add option in Settings to clean all visible trails from the map
 * **Feat:** : the settings you choose (layer type, POI category filter, tracking option) is now saved and used across the whole app!
 * **Feat:** : new bounding button in the map
 * **Feat:** : now you can filter by GR/HR
