@@ -97,12 +97,12 @@
 * **Feat:** SettingsView with new setting : set the average speed and other options
 * **Fix:** Fix UI in LayerView, localizables
 
-## 1.10 (current release)
+## 1.10
 * **Refactor:** : TrailView UI
 * **Feat:** : sharing GPX files (import and export to another app/device/person)
 * **Fix:** : not saving Trails if toggle isDisplayedOnMap
 
-## 2.0 (next release)
+## 2.0 (current release)
 * **Feat:** : add more than 1600 POIs (peaks, refuges, shops...) with generated icons and remote pictures persisted locally if internet is available to be available offline later during the hike
 * **Feat:** : in InfoPoiView on the map (bottomSheet), see website and phone number if available, and click and star button if you can collect the POI
 * **Feat:** : now you can search and filter POIs by categories and sort them by name or altitude
@@ -112,3 +112,12 @@
 * **Feat:** : Collection feature (collect POIs if you hike close to them)
 * **Feat:** : you can filter collected POIs as well by categories and sort them by name, altitude or date of collection
 * **Feat:** : send your user position in Settings and it displays on the recipient's app the sender's location on a detailed IGN map (France only)
+
+## 2.1 (next release)
+* **Feat:** : add more POIs (peaks, refuges, lakes, shops...)
+* **Feat:** : the settings you choose (layer type, POI category filter, tracking option) is now saved and used across the whole app!
+* **Feat:** : new bounding button in the map
+* **Feat:** : now you can filter by GR/HR
+* **Fix:** : bug in Collection not displaying titles in dark mode + collection counter
+* **Feat:** : add / remove any POI to your collection from the map or the POI list even if you're not there (in case you forgot to add it, more freedom!)
+* **Feat:** : New more colorful difficulty display for a trail
