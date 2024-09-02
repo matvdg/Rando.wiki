@@ -117,8 +117,9 @@
 * **Feat:** : add more POIs (peaks, refuges, lakes, shops...)
 * **Feat:** : add HRP trails
 * **Feat:** : add option in Settings to clean all visible trails from the map
+* **Feat:** : add option in Settings to display GR10 and HRP on the map
 * **Feat:** : the settings you choose (layer type, POI category filter, tracking option) is now saved and used across the whole app!
-* **Feat:** : new bounding button in the map
+* **Feat:** : new bounding button in the map + zoom/tracking bug fixes
 * **Feat:** : now you can filter by GR/HR
 * **Fix:** : bug in Collection not displaying titles in dark mode + collection counter
 * **Feat:** : add / remove any POI to your collection from the map or the POI list even if you're not there (in case you forgot to add it, more freedom!)
