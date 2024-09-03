@@ -125,4 +125,5 @@
 * **Fix:** : bug in Collection not displaying titles in dark mode + collection counter
 * **Feat:** : add / remove any POI to your collection from the map or the POI list even if you're not there (in case you forgot to add it, more freedom!)
 * **Feat:** : New more colorful difficulty display for a trail
+* **Feat:** : Tips (TipKit) for iOS 17 and above
 * **Fix:** : bug fixes in Flyover 3D Tour: animation starts and stops immediately, appropriate layer is set and then removed
