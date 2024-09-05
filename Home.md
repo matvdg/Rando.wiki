@@ -133,3 +133,9 @@
 * **Feat:** : add more POIs (peaks, lakes...)
 * **Fix:** : bug fixes: some wording, icons
 * **Fix:** : improved navigation in TrailDetailView with a navigationBar, swipe from left gesture is back
+
+## 2.3 (next release)
+* **Feat:** : context menu (right click on macOS and long press on iOS & iPadOS) for Trail/Collection/PoiView
+* **Feat:** : edit collected POI's date & comment
+* **Feat:** : add more POIs (camping, shops...) and two more GR10 variants
+* **Fix:** : bug fixes: some wording, icons
