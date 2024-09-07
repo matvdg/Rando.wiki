@@ -113,7 +113,7 @@
 * **Feat:** : you can filter collected POIs as well by categories and sort them by name, altitude or date of collection
 * **Feat:** : send your user position in Settings and it displays on the recipient's app the sender's location on a detailed IGN map (France only)
 
-## 2.1 (current release)
+## 2.1
 * **Feat:** : add more POIs (peaks, refuges, lakes, shops...)
 * **Feat:** : add HRP trails
 * **Feat:** : elevation graph tap is displayed on the map!
@@ -128,7 +128,7 @@
 * **Feat:** : Tips (TipKit) for iOS 17 and above
 * **Fix:** : bug fixes in Flyover 3D Tour: animation starts and stops immediately, appropriate layer is set and then removed
 
-## 2.2 (next release)
+## 2.2 (current release)
 * **Feat:** : iCloud Documents sync is here! Never lose your trails or collection even if you uninstall/reinstall the app! Also, there is live syncing between yours apps on different platforms (iOS/iPadOS/macOS).
 * **Feat:** : add more POIs (peaks, lakes...)
 * **Fix:** : bug fixes: some wording, icons
@@ -137,5 +137,7 @@
 ## 2.3 (next release)
 * **Feat:** : context menu (right click on macOS and long press on iOS & iPadOS) for Trail/Collection/PoiView
 * **Feat:** : edit collected POI's date & comment
+* **Feat:** : edit collected POI's gallery! Add photos from library or camera & watch them in fullscreen or delete them (long press on iOS/right clic on macOS) Photos are synced in iCloud.
 * **Feat:** : add more POIs (camping, shops...) and two more GR10 variants
 * **Fix:** : bug fixes: some wording, icons
+* **Fix:** : remove useless fullscreen button in macOS (MapView)
