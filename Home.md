@@ -135,7 +135,7 @@
 * **Fix:** : improved navigation in TrailDetailView with a navigationBar, swipe from left gesture is back
 
 ## 2.3 (next release)
-* **Feat:** : search in maps with Apple Vision text recognition! (IGN maps are just images but Vision recognizes text)
+* **Feat:** : search in maps with Apple Vision text recognition and storing all keywords in iCloud with SwiftData! (maps layers such ad IGN or Open Topo are just images but Vision recognizes text)
 * **Feat:** : context menu (right click on macOS and long press on iOS & iPadOS) for Trail/Collection/PoiView
 * **Feat:** : edit collected POI's date & comment
 * **Feat:** : edit collected POI's gallery! Add photos from library or camera & watch them in fullscreen or delete them (long press on iOS/right clic on macOS) Photos are synced in iCloud.
